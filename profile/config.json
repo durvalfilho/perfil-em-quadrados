@@ -1,0 +1,125 @@
+{
+  "username": "seu-usuario",
+  "headerName": "SEU NOME",
+  "fullName": "Seu Nome Completo",
+  "role": "Seu cargo",
+  "tagline": "o que você constrói, em uma linha",
+  "location": "Cidade, UF, Brasil",
+  "photo": "profile/avatar.jpg",
+  "summary": [
+    "Uma ou duas frases sobre **o problema que você resolve** e com quais tecnologias."
+  ],
+  "cards": [
+    "header",
+    "projects",
+    "stack",
+    "about",
+    "stats",
+    "languages",
+    "streak",
+    "footer"
+  ],
+  "featured": [
+    {
+      "name": "Projeto principal",
+      "kind": "o que ele é",
+      "url": "https://example.com",
+      "linkLabel": "ver no ar",
+      "problem": "o que era difícil antes.",
+      "solution": "o que o sistema faz.",
+      "engineering": "a decisão técnica de que você mais se orgulha.",
+      "stack": [
+        "TypeScript",
+        "React"
+      ]
+    }
+  ],
+  "otherProjects": [
+    {
+      "name": "Outro projeto",
+      "solves": "O que ele resolve, em uma frase.",
+      "stack": "Python"
+    }
+  ],
+  "openSource": {
+    "title": "git blame: o que é da comunidade, o que é meu",
+    "intro": "Uso open source onde ele já resolve bem e concentro meu tempo na regra de negócio.",
+    "rows": [
+      {
+        "need": "Interface",
+        "base": "shadcn/ui",
+        "mine": "O que você criou em cima."
+      }
+    ]
+  },
+  "stack": [
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodejs"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "VS Code",
+      "icon": "vscode"
+    }
+  ],
+  "contact": "Como e para que falar com você.",
+  "links": [
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/seu-usuario/"
+    },
+    {
+      "name": "Portfólio",
+      "icon": "globe",
+      "url": "https://example.com"
+    },
+    {
+      "name": "E-mail",
+      "icon": "email",
+      "url": "mailto:voce@example.com"
+    }
+  ],
+  "about": [
+    {
+      "message": "o que você está construindo",
+      "date": "hoje"
+    },
+    {
+      "message": "o que você está estudando",
+      "date": "esta semana"
+    },
+    {
+      "message": "algo que você publicou",
+      "date": "mês passado"
+    },
+    {
+      "message": "quando você começou",
+      "date": "2024"
+    }
+  ]
+}

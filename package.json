@@ -1,0 +1,17 @@
+{
+  "name": "perfil-em-quadrados",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.4"
+  }
+}
